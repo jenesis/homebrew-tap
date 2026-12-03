@@ -3,9 +3,9 @@
 class Jenesis < Formula
   desc "A Java-native build tool."
   homepage "https://github.com/jenesis/jenesis"
-  url "https://github.com/jenesis/jenesis/releases/download/v0.18.2/jenesis-0.18.2.zip"
-  version "0.18.2"
-  sha256 "d5a3d95c3224ad8345fb246b9fb2809c2830d4585d2af53130f17bbe8e81c80f"
+  url "https://github.com/jenesis/jenesis/releases/download/v0.19.0/jenesis-0.19.0.zip"
+  version "0.19.0"
+  sha256 "7b5fccfce092bcb58acfc2e1277b9ee24694227bb2cc5d87c4e32956fda7c30e"
   license "Apache-2.0"
 
   depends_on "openjdk@25"
